@@ -86,7 +86,6 @@ ersmeta:EnergyResearchSoftware a rdfs:Class, sh:NodeShape, owl:Ontology;
 		sh:description "Link (URL) to the repository where the un-compiled, human readable code and related code is located (SVN, GitHub, CodePlex, institutional GitLab instance, etc.)."@en ;
 		sh:name "codeRepository"@de, "codeRepository"@en ;
 		sh:order 39 ;
-		sh:maxCount 1 ;
 		sh:path schema:codeRepository ;
 	], [
 		sh:datatype xsd:date ;
@@ -99,7 +98,6 @@ ersmeta:EnergyResearchSoftware a rdfs:Class, sh:NodeShape, owl:Ontology;
 	], [
 		sh:datatype xsd:anyURI ;
 		sh:description "Link (URL) to the documentation describing the code and is useful for developers."@en ;
-		sh:maxCount 1 ;
 		sh:name "documentation"@en ;
 		sh:order 40 ;
 		sh:path okn:hasDocumentation ;
@@ -315,7 +313,6 @@ ersmeta:EnergyResearchSoftware a rdfs:Class, sh:NodeShape, owl:Ontology;
 		sh:description "Link (URL) to software bug reporting or issue tracking system"@en ;
 		sh:name "issueTracker"@en ;
 		sh:order 23 ;
-		sh:maxCount 1 ;
 		sh:path codemeta:issueTracker ;
 	], [
 		sh:node schema:ScholarlyArticle ;

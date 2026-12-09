@@ -76,7 +76,8 @@
     },
     "codeRepository": {
       "@id": "schema:codeRepository",
-      "@type": "http://www.w3.org/2001/XMLSchema#string"
+      "@type": "http://www.w3.org/2001/XMLSchema#string",
+      "@container": "@set"
     },
     "collectionSize": {
       "@id": "schema:collectionSize",
@@ -203,7 +204,8 @@
     },
     "documentation": {
       "@id": "okn:hasDocumentation",
-      "@type": "http://www.w3.org/2001/XMLSchema#anyURI"
+      "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+      "@container": "@set"
     },
     "example": {
       "@id": "okn:hasExample",
@@ -259,7 +261,8 @@
     },
     "issueTracker": {
       "@id": "codemeta:issueTracker",
-      "@type": "http://www.w3.org/2001/XMLSchema#anyURI"
+      "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+      "@container": "@set"
     },
     "keywords": {
       "@id": "schema:keywords",

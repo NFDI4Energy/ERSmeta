@@ -24,7 +24,7 @@
   "developmentStatus": "Active",
   "developerStructure": [ "Local Research Group", "Community (Open Source Research Software)" ],
   "cycleOfUpdates": "Monthly",
-  "issueTracker": "https://github.com/OFFIS-DAI/mango/issues",
+  "issueTracker": [ "https://github.com/OFFIS-DAI/mango/issues" ],
   "referencePublication": [
     {
       "identifier": "https://doi.org/10.1016/j.softx.2024.101791"
@@ -194,8 +194,8 @@
     }
   ],
   "downloadUrl": "https://pypi.org/project/mango-agents/",
-  "codeRepository": "https://github.com/OFFIS-DAI/mango",
-  "documentation": "https://mango-agents.readthedocs.io/en/latest/index.html",
+  "codeRepository": [ "https://github.com/OFFIS-DAI/mango" ],
+  "documentation": [ "https://mango-agents.readthedocs.io/en/latest/index.html" ],
   "readme": "https://raw.githubusercontent.com/OFFIS-DAI/mango/master/README.md",
   "buildInstruction": "https://mango-agents.readthedocs.io/en/latest/installation.html",
   "supportGiven": true,

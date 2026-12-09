@@ -1001,8 +1001,11 @@
     },
     "issueTracker": {
       "description": "Link (URL) to software bug reporting or issue tracking system",
-      "type": "string",
-      "title": "issueTracker"
+      "title": "issueTracker",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     },
     "url": {
       "description": "Homepage of the tool. URL of the item.",
@@ -1360,13 +1363,19 @@
     },
     "codeRepository": {
       "description": "Link (URL) to the repository where the un-compiled, human readable code and related code is located (SVN, GitHub, CodePlex, institutional GitLab instance, etc.).",
-      "type": "string",
-      "title": "codeRepository"
+      "title": "codeRepository",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     },
     "documentation": {
       "description": "Link (URL) to the documentation describing the code and is useful for developers.",
       "title": "documentation",
-      "type": "string"
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     },
     "readme": {
       "description": "Link (URL) to the documentation describing the code and is useful for developers.",
