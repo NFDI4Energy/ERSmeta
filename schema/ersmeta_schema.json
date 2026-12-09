@@ -1006,7 +1006,7 @@
     },
     "url": {
       "description": "Homepage of the tool. URL of the item.",
-      "title": "website",
+      "title": "url",
       "type": "array",
       "items": {
         "type": "string"
@@ -1020,7 +1020,7 @@
       "items": { "$ref": "#/$defs/ScholarlyArticle" }
     },
     "preferredCitation": {
-      "description": "A reference to another work that should be cited instead of the software or dataset itself. Note that the principles of ?\"software citation\"?and \"data citation\" require that software should be cited on the same basis as any other research product such as a paper or a book. Adding a different preferred citation may result in a violation of the respective primary principle, \"Importance\", when others cite this work.",
+      "description": "A reference to another work that should be cited instead of the software or dataset itself. Note that the principles of \"software citation\" and \"data citation\" require that software should be cited on the same basis as any other research product such as a paper or a book. Adding a different preferred citation may result in a violation of the respective primary principle, \"Importance\", when others cite this work.",
       "title": "preferredCitation",
       "$ref": "#/$defs/ScholarlyArticle"
     },

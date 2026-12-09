@@ -247,10 +247,10 @@ ersmeta:EnergyResearchSoftware a rdfs:Class, sh:NodeShape, owl:Ontology;
 	], [
 		sh:datatype xsd:string ;
 		sh:description "Country where the software was developed. Country codes as defined by ISO 3166-1 alpha-2 should be used."@en ;
+		sh:in ( "AD" "AE" "AF" "AG" "AI" "AL" "AM" "AO" "AQ" "AR" "AS" "AT" "AU" "AW" "AX" "AZ" "BA" "BB" "BD" "BE" "BF" "BG" "BH" "BI" "BJ" "BL" "BM" "BN" "BO" "BQ" "BR" "BS" "BT" "BV" "BW" "BY" "BZ" "CA" "CC" "CD" "CF" "CG" "CH" "CI" "CK" "CL" "CM" "CN" "CO" "CR" "CU" "CV" "CW" "CX" "CY" "CZ" "DE" "DJ" "DK" "DM" "DO" "DZ" "EC" "EE" "EG" "EH" "ER" "ES" "ET" "FI" "FJ" "FK" "FM" "FO" "FR" "GA" "GB" "GD" "GE" "GF" "GG" "GH" "GI" "GL" "GM" "GN" "GP" "GQ" "GR" "GS" "GT" "GU" "GW" "GY" "HK" "HM" "HN" "HR" "HT" "HU" "ID" "IE" "IL" "IM" "IN" "IO" "IQ" "IR" "IS" "IT" "JE" "JM" "JO" "JP" "KE" "KG" "KH" "KI" "KM" "KN" "KP" "KR" "KW" "KY" "KZ" "LA" "LB" "LC" "LI" "LK" "LR" "LS" "LT" "LU" "LV" "LY" "MA" "MC" "MD" "ME" "MF" "MG" "MH" "MK" "ML" "MM" "MN" "MO" "MP" "MQ" "MR" "MS" "MT" "MU" "MV" "MW" "MX" "MY" "MZ" "NA" "NC" "NE" "NF" "NG" "NI" "NL" "NO" "NP" "NR" "NU" "NZ" "OM" "PA" "PE" "PF" "PG" "PH" "PK" "PL" "PM" "PN" "PR" "PS" "PT" "PW" "PY" "QA" "RE" "RO" "RS" "RU" "RW" "SA" "SB" "SC" "SD" "SE" "SG" "SH" "SI" "SJ" "SK" "SL" "SM" "SN" "SO" "SR" "SS" "ST" "SV" "SX" "SY" "SZ" "TC" "TD" "TF" "TG" "TH" "TJ" "TK" "TL" "TM" "TN" "TO" "TR" "TT" "TV" "TW" "TZ" "UA" "UG" "UM" "US" "UY" "UZ" "VA" "VC" "VE" "VG" "VI" "VN" "VU" "WF" "WS" "YE" "YT" "ZA" "ZM" "ZW" ) ;
 		sh:name "countryOfOrigin"@de, "countryOfOrigin"@en ;
 		sh:order 36 ;
 		sh:path schema:countryOfOrigin ;
-		sh:maxLength 2 ;
 	], [
 		sh:description "Description of development status, e.g. Active, inactive, suspended. See repostatus.org"@en ;
 		sh:name "developmentStatus"@en ;
@@ -298,7 +298,7 @@ ersmeta:EnergyResearchSoftware a rdfs:Class, sh:NodeShape, owl:Ontology;
 		sh:path schema:estimatedCost ;
 	], [
 		sh:node schema:ScholarlyArticle ;
-		sh:description "A reference to another work that should be cited instead of the software or dataset itself. Note that the principles of  \"software citation\" and \"data citation\" require that software should be cited on the same basis as any other research product such as a paper or a book. Adding a different preferred citation may result in a violation of the respective primary principle, \"Importance\", when others cite this work."@en ;
+		sh:description "A reference to another work that should be cited instead of the software or dataset itself. Note that the principles of \"software citation\" and \"data citation\" require that software should be cited on the same basis as any other research product such as a paper or a book. Adding a different preferred citation may result in a violation of the respective primary principle, \"Importance\", when others cite this work."@en ;
 		sh:maxCount 1 ;
 		sh:name "preferredCitation"@en ;
 		sh:order 25 ;
@@ -397,10 +397,10 @@ ersmeta:EnergyResearchSoftware a rdfs:Class, sh:NodeShape, owl:Ontology;
 	], [
 		sh:datatype xsd:string ;
 		sh:description "Language used within the software (e.g. variables, documentation). Standard: IETF (BCP47)"@en ;
+		sh:in ( "ar-SA" "bn-BD" "bn-IN" "cs-CZ" "da-DK" "de-AT" "de-CH" "de-DE" "el-GR" "en-AU" "en-CA" "en-GB" "en-IE" "en-IN" "en-NZ" "en-US" "en-ZA" "es-AR" "es-CL" "es-CO" "es-ES" "es-MX" "es-US" "fi-FI" "fr-BE" "fr-CA" "fr-CH" "fr-FR" "he-IL" "hi-IN" "hu-HU" "id-ID" "it-CH" "it-IT" "ja-JP" "ko-KR" "nl-BE" "nl-NL" "no-NO" "pl-PL" "pt-BR" "pt-PT" "ro-RO" "ru-RU" "sk-SK" "sv-SE" "ta-IN" "ta-LK" "th-TH" "tr-TR" "zh-CN" "zh-HK" "zh-TW" ) ;
 		sh:name "inLanguage"@en ;
 		sh:order 7 ;
 		sh:path schema:inLanguage ;
-		sh:maxLength 2 ;
 	], [
 		sh:description """Research domain for which the software was written."""@en ;
 		sh:name "domain"@en ;
@@ -447,14 +447,14 @@ ersmeta:EnergyResearchSoftware a rdfs:Class, sh:NodeShape, owl:Ontology;
 		sh:path ersmeta:compatibleHardware ;
 	], [
 		sh:datatype xsd:string ;
-		sh:node schema:dataSet ;
+		sh:node schema:Dataset ;
 		sh:description "Data which is compatible to this software."@en ;
 		sh:name "compatibleData"@en ;
 		sh:order 52 ;
 		sh:path ontosoft:hasRelevantDataSources ;
 	], [
 		sh:datatype xsd:string ;
-		sh:node schema:dataSet ;
+		sh:node schema:Dataset ;
 		sh:description "Data that is directly used by the provided software"@en ;
 		sh:name "usedData"@en ;
 		sh:order 53 ;
