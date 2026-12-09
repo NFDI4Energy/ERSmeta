@@ -1,5 +1,5 @@
 {
-  "@context": "https://github.com/NFDI4Energy/ERSmeta/blob/main/schema/ersmeta.jsonld",
+  "@context": "https://raw.githubusercontent.com/NFDI4Energy/ERSmeta/main/schema/ersmeta.jsonld",
   "name": "mango",
   "acronym": "mango",
   "logo": "https://github.com/OFFIS-DAI/mango/logo.png",
