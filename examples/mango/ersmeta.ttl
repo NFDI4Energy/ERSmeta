@@ -12,10 +12,10 @@
 [] a ersmeta:EnergyResearchSoftware;
   ontosoft:hasCompatibleSoftware [
     schema:name "Cosima"^^xsd:string ;
-    schema:url "https://cosima.offis.de/"^^xsd:string
+    schema:url "https://cosima.offis.de/"^^xsd:anyURI
   ], [
     schema:name "mosaik"^^xsd:string ;
-    schema:url "https://mosaik.offis.de/"^^xsd:string
+    schema:url "https://mosaik.offis.de/"^^xsd:anyURI
   ] ;
   ontosoft:hasSoftwareSupport true ;
   ontosoft:hasUseLimitations "Limited to smaller systems"^^xsd:string ;
@@ -174,10 +174,10 @@
   ] ;
   schema:memoryRequirements "8GB"^^xsd:string ;
   schema:name "mango"^^xsd:string ;
-  schema:operatingSystem wd:Q388, wd:Q1406, wd:14116 ;
+  schema:operatingSystem wd:Q388, wd:Q1406, wd:Q14116 ;
   schema:processorRequirements "x86_64"^^xsd:string ;
   schema:programmingLanguage wd:Q31205855  ;
-  schema:schemaVersion "0.8"^^xsd:string ;
+  schema:schemaVersion "0.9"^^xsd:string ;
   schema:sdLicense [
     a schema:CreativeWork ;
     schema:identifier "CC0-1.0"^^xsd:string ;

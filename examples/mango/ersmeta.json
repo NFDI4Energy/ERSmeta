@@ -1,5 +1,5 @@
 {
-  "@context": "https://github.com/NFDI4Energy/ERSmeta/blob/main/schema/ersmeta.jsonld",
+  "@context": "https://raw.githubusercontent.com/NFDI4Energy/ERSmeta/main/schema/ersmeta.jsonld",
   "name": "mango",
   "acronym": "mango",
   "logo": "https://github.com/OFFIS-DAI/mango/logo.png",
@@ -24,7 +24,7 @@
   "developmentStatus": "Active",
   "developerStructure": [ "Local Research Group", "Community (Open Source Research Software)" ],
   "cycleOfUpdates": "Monthly",
-  "issueTracker": "https://github.com/OFFIS-DAI/mango/issues",
+  "issueTracker": [ "https://github.com/OFFIS-DAI/mango/issues" ],
   "referencePublication": [
     {
       "identifier": "https://doi.org/10.1016/j.softx.2024.101791"
@@ -194,7 +194,7 @@
     }
   ],
   "downloadUrl": "https://pypi.org/project/mango-agents/",
-  "codeRepository": "https://github.com/OFFIS-DAI/mango",
+  "codeRepository": [ "https://github.com/OFFIS-DAI/mango" ],
   "documentation": [ "https://mango-agents.readthedocs.io/en/latest/index.html" ],
   "readme": "https://raw.githubusercontent.com/OFFIS-DAI/mango/master/README.md",
   "buildInstruction": "https://mango-agents.readthedocs.io/en/latest/installation.html",
@@ -257,17 +257,16 @@
   ],
   "purpose": [ "Simulation", "Analysis", "Support of agent based architectures", "Support for communication simulations of distributed systems" ],
   "method": [ "agent-based modeling" ],
-  "coversSector": [ "ICT" ],
   "useCase": [ "Energy market analysis", "Control strategies for energy systems", "Distributed optimization" ],
   "limitation": [ "Limited to smaller systems" ],
   "featureList": [ "Structuring complex agents with loose coupling and agent roles", "Supports communication between agents directly via TCP or via an external MQTT broker", "Built-in codecs: JSON and protobuf", "Message definition based on the FIPA ACL standard", "Container mechanism to speedup local message exchange" ],
   "tests": [
     {
-      "collectionSize": "4",
+      "collectionSize": 4,
       "url": [ "https://github.com/OFFIS-DAI/mango/tree/development/tests/integration_tests" ]
     },
     {
-      "collectionSize": "15",
+      "collectionSize": 15,
       "url": [ "https://github.com/OFFIS-DAI/mango/tree/development/tests/unit_tests" ]
     }
   ],
@@ -287,7 +286,7 @@
     "networkx>=3.4.1"
   ],
   "fileSize": "136KB",
-  "metadataVersion": "0.8",
+  "metadataVersion": "0.9",
   "sdLicense": [
     {
       "identifier": "CC0-1.0",
